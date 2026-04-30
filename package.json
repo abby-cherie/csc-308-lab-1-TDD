@@ -1,0 +1,24 @@
+{
+  "name": "csc-308-lab-1-tdd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "stock-portfolio.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abby-cherie/csc-308-lab-1-TDD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/abby-cherie/csc-308-lab-1-TDD/issues"
+  },
+  "homepage": "https://github.com/abby-cherie/csc-308-lab-1-TDD#readme",
+  "dependencies": {
+    "jest": "^29.7.0"
+  }
+}
